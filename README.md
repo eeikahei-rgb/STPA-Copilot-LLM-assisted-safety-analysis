@@ -36,9 +36,11 @@ The quality of the generated analysis is heavily dependent on the quality of the
 
 Fortunately, running the analysis again is considerably easier than arguing with a spreadsheet for hours.
 
-The intended workflow is shown below:
+The intended workflow is shown below along with application snippet.
 
 ![Intended workflow](/Figures/LLM%20STPA%20workflow.PNG)
+
+![Application UI](/Figures/Application_Snippet.PNG)
 
 ## Installation
 

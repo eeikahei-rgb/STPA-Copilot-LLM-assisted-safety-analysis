@@ -38,7 +38,7 @@ Fortunately, running the analysis again is considerably easier than arguing with
 
 The intended workflow is shown below:
 
-![Intended workflow](/Figures/LLM%20STPA%20workflow.png)
+![Intended workflow](/Figures/LLM%20STPA%20workflow.PNG)
 
 ## Installation
 

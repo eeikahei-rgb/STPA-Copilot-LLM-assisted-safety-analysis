@@ -1,0 +1,29 @@
+# Local environment settings and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments, bytecode, and test/coverage output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and generated output
+node_modules/
+frontend/dist/
+coverage/
+
+# Local database, generated reports, and logs
+/stpa.db
+/exports/
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db

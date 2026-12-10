@@ -1,0 +1,23 @@
+{
+  "id": "energy_lab_case",
+  
+    "name": "Energy Lab Case",
+
+  "system_description": "The energy lab contains a battery, inverter, grid connection, and safety switch. The operator supervises startup and normal operation.",
+
+  "expected_losses": [
+    "Personnel injury",
+    "Equipment damage"
+  ],
+
+  "expected_hazards": [
+    "Energy system operates outside safe limits",
+    "System energized when unsafe"
+  ],
+
+  "expected_controllers": [
+    "Operator",
+    "Energy Management Controller",
+    "Safety Switch"
+  ]
+}

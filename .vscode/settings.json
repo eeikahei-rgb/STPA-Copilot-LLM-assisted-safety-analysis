@@ -1,0 +1,20 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "pytest": true,
+        "/^python -m pytest -q$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "npm run build": true,
+        "npm.cmd": true,
+        "/^python -m py_compile \\.\\.\\\\app\\\\main\\.py \\.\\.\\\\app\\\\services\\\\report_service\\.py \\.\\.\\\\app\\\\services\\\\uca_scoring_service\\.py$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^python -c \"from pypdf import PdfReader; p='documents/STPA_Handbook\\.pdf'; r=PdfReader\\(p\\); terms=\\('system-level constraint','system safety constraint','hazardous system state','safety constraint'\\); hits=0\nfor i,page in enumerate\\(r\\.pages\\):\n t=\\(page\\.extract_text\\(\\) or ''\\)\\.replace\\('\\\\\\\\n',' '\\)\n lo=t\\.lower\\(\\)\n if any\\(x in lo for x in terms\\):\n  for term in terms:\n   at=lo\\.find\\(term\\)\n   if at>=0:\n    print\\(f'PAGE \\{i\\+1\\} \\[\\{term\\}\\]: \\{t\\[max\\(0,at-350\\):at\\+850\\]\\}'\\); hits\\+=1\n    if hits>=8: raise SystemExit\n\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "&": true
+    }
+}

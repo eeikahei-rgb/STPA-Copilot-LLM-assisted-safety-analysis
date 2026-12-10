@@ -410,7 +410,7 @@ Especially welcome:
 - software engineering improvements that make the code look slightly less vibe coded
 
 ## Authors and acknowledgment
-E.Ikäheimo, Doctoral researcher at University of Oulu.
+E.I., Doctoral researcher at University of Oulu.
 
 **Disclaimer**: I'm by no means an expert in STPA, and I made this tool to help myself to create reports and overcome the initial learning curve.
 
